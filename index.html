@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="en-NZ" class="scroll-smooth">
+<head>
+  <!-- Metadata and Responsive Viewport -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Facebook 2026 Post Monetisation — Beginner's Information Pack (NZ Edition)</title>
+
+  <!-- Google Fonts: Inter for crisp, modern business-ready legibility -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Configuration: Inter font and complete brand tokens -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              200: '#c7d2fe',
+              500: '#4f46e5',
+              600: '#4338ca',
+              700: '#3730a3',
+              900: '#1e1b4b',
+            },
+            kiwi: {
+              50: '#ecfdf5',
+              100: '#d1fae5',
+              200: '#a7f3d0',
+              300: '#6ee7b7',
+              500: '#10b981',
+              600: '#059669',
+              700: '#047857',
+            }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+
+<body class="bg-slate-100 text-slate-800 font-sans antialiased selection:bg-brand-100 selection:text-brand-900 print:bg-white">
+
+  <!-- ===================================================================== -->
+  <!-- TOP STICKY NAVIGATION & ACTION BAR (Hidden when printing to PDF)      -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200 shadow-sm print:hidden">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <!-- Brand Identity -->
+      <div class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-600 to-teal-500 flex items-center justify-center text-white font-extrabold text-sm shadow-sm">
+          ZM
+        </div>
+        <div>
+          <p class="text-sm font-bold text-slate-900 leading-tight">Facebook 2026 Monetisation Pack</p>
+          <p class="text-xs text-slate-500">NZ Beginner's Guide &bull; 3 Pages + References</p>
+        </div>
+      </div>
+
+      <!-- Quick Page Navigation Pills -->
+      <nav aria-label="Document pages" class="flex flex-wrap items-center gap-1.5">
+        <a href="#page-1" class="px-3 py-2 text-xs sm:text-sm font-semibold rounded-lg text-slate-700 hover:bg-slate-100 hover:text-brand-600 transition">
+          1. Title &amp; Disclaimer
+        </a>
+        <a href="#page-2" class="px-3 py-2 text-xs sm:text-sm font-semibold rounded-lg text-slate-700 hover:bg-slate-100 hover:text-brand-600 transition">
+          2. Programmes &amp; Terms
+        </a>
+        <a href="#page-3" class="px-3 py-2 text-xs sm:text-sm font-semibold rounded-lg text-slate-700 hover:bg-slate-100 hover:text-brand-600 transition">
+          3. Checklist Infographic
+        </a>
+        <a href="#references" class="px-3 py-2 text-xs sm:text-sm font-semibold rounded-lg text-slate-700 hover:bg-slate-100 hover:text-brand-600 transition">
+          References
+        </a>
+      </nav>
+
+      <!-- Print / Save PDF Button -->
+      <button
+        type="button"
+        id="printBtn"
+        class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-brand-600 active:scale-[0.98] text-white text-xs sm:text-sm font-semibold shadow-sm transition cursor-pointer"
+      >
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v8H6v-8z" />
+        </svg>
+        Print / Save PDF
+      </button>
+    </div>
+  </header>
+
+  <!-- Inline Notification Toast (Replaces alert()/confirm()) -->
+  <div id="toastBanner" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 hidden max-w-sm rounded-2xl bg-slate-900 text-white px-4 py-3 shadow-xl border border-slate-700 text-sm font-medium print:hidden">
+    <div class="flex items-center gap-2.5">
+      <span class="w-2.5 h-2.5 rounded-full bg-kiwi-500 shrink-0"></span>
+      <span id="toastMessage">Progress updated.</span>
+    </div>
+  </div>
+
+  <!-- Main Document Container -->
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-6 sm:py-10 space-y-8 sm:space-y-12 print:max-w-none print:p-0 print:space-y-0">
+
+    <!-- =================================================================== -->
+    <!-- PAGE 1: BASIC TITLE PAGE, CO-CREATION NOTE, QA & NZ DISCLAIMER      -->
+    <!-- =================================================================== -->
+    <section
+      id="page-1"
+      class="bg-white rounded-3xl shadow-md border border-slate-200 overflow-hidden break-after-page print:rounded-none print:shadow-none print:border-0"
+    >
+      <!-- Subtle Clean Top Accent Bar -->
+      <div class="h-2.5 w-full bg-gradient-to-r from-brand-600 via-teal-500 to-amber-400"></div>
+
+      <div class="p-6 sm:p-10 md:p-12 flex flex-col justify-between min-h-[780px] print:min-h-0 print:p-8">
+        <!-- Top Eyebrow & Page Tag -->
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-5">
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-50 text-brand-700 text-xs font-bold tracking-wide uppercase">
+            <span class="w-2 h-2 rounded-full bg-brand-600"></span>
+            Beginner's Information Pack &bull; Aotearoa New Zealand
+          </span>
+          <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Page 1 of 3</span>
+        </div>
+
+        <!-- Core Title Block (Clean, Business-Like, Inspiring) -->
+        <div class="my-8 sm:my-10">
+          <p class="text-sm font-semibold text-teal-600 uppercase tracking-wider mb-3">
+            Digital Creator &amp; Small Business Starter Series
+          </p>
+          <h1 class="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight leading-tight">
+            Facebook Post Monetisation
+            <span class="block text-brand-600 mt-1">2026 Quick-Start Guide</span>
+          </h1>
+          <p class="mt-4 text-base sm:text-lg text-slate-600 max-w-2xl leading-relaxed">
+            A clear, practical introduction to how Facebook's 2026 creator monetisation programmes work, the rules that protect your eligibility, and the exact steps to get ready. Intended for creators and emerging businesses aged <strong>18 years and over</strong>, written in plain New Zealand English (pitched at an accessible senior secondary / NCEA Levels 1&ndash;3 reading level so it is straightforward to understand and apply).
+          </p>
+        </div>
+
+        <!-- Co-Creation Declaration & Production Details -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+          <!-- Co-Creation Card -->
+          <div class="rounded-2xl bg-slate-50 border border-slate-200 p-5">
+            <h2 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">About This Information Pack</h2>
+            <p class="text-sm text-slate-700 leading-relaxed">
+              This beginner's information pack was collaboratively developed by <strong class="text-slate-900">ZM</strong> and <strong class="text-slate-900">AI</strong> to give everyday creators and emerging business builders a clean, reliable starting point on Facebook post monetisation.
+            </p>
+            <div class="mt-4 pt-3 border-t border-slate-200 flex flex-wrap gap-x-5 gap-y-2 text-xs text-slate-600">
+              <div><span class="font-semibold text-slate-900">Co-authors:</span> ZM &amp; AI</div>
+              <div><span class="font-semibold text-slate-900">Intended Audience:</span> Ages 18 years and over</div>
+              <div><span class="font-semibold text-slate-900">Reading Level:</span> NZ Curriculum L6&ndash;8 (NCEA L1&ndash;3 plain English)</div>
+            </div>
+          </div>
+
+          <!-- Production Date, QA Verification & Projected Review Cycle -->
+          <div class="rounded-2xl bg-kiwi-50/70 border border-kiwi-100 p-5">
+            <h2 class="text-xs font-bold uppercase tracking-wider text-kiwi-700 mb-2">Production, Quality Assurance &amp; Review Cycle</h2>
+            <ul class="space-y-2 text-xs sm:text-sm text-slate-700">
+              <li class="flex items-start gap-2">
+                <span class="font-bold text-slate-900 shrink-0">Original Produced:</span>
+                <span>Wednesday, 9 December 2026, 05:54 NZDT (UTC+13; NZDT runs 27 Sep 2026 &ndash; 4 Apr 2027, reverting to NZST UTC+12 in winter)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="font-bold text-slate-900 shrink-0">QA Audited:</span>
+                <span>Wednesday, 9 December 2026, 06:10 NZDT &mdash; full accuracy &amp; technical QA passed across 16 official Meta &amp; NZ Government primary sources (listed in the References appendix).</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="font-bold text-kiwi-700 shrink-0">Projected Review Date:</span>
+                <span class="font-semibold text-slate-900">9 March 2027</span>
+              </li>
+            </ul>
+            <p class="mt-2 text-xs text-slate-500 leading-snug">
+              <em>Why 90 days?</em> Meta does not publish a fixed annual review calendar for monetisation policies; updates roll out periodically (often around Q1/March and Q4), and policy or eligibility changes can take effect with little or no advance notice.
+            </p>
+          </div>
+        </div>
+
+        <!-- Legal Age Eligibility Requirement (18+) -->
+        <div class="rounded-2xl bg-amber-50 border border-amber-200 p-4 mb-6 flex items-start gap-3">
+          <div class="w-8 h-8 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center shrink-0 mt-0.5">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M12 2a10 10 0 100 20 10 10 0 000-20z" />
+            </svg>
+          </div>
+          <div class="text-xs sm:text-sm text-amber-950 leading-relaxed">
+            <strong class="font-bold">Legal Age Requirement (18+):</strong> This pack is intended for an audience aged <strong>18 years and over</strong>. Under Meta's 2026 terms, you must be at least <strong>18 years old</strong> to accept monetisation agreements, set up a payout account, and receive earnings. Although written in accessible plain English suitable for all adult readers, anyone under 18 should read this strictly for general learning only and must not attempt to enter monetisation contracts until legally eligible.
+          </div>
+        </div>
+
+        <!-- Prominent New Zealand Legal Disclaimer -->
+        <div class="rounded-2xl bg-slate-900 text-slate-200 p-5 sm:p-6">
+          <div class="flex items-center gap-2 mb-2.5">
+            <svg class="w-4 h-4 text-amber-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01M10.29 3.86l-8.2 14.2A2 2 0 003.82 21h16.36a2 2 0 001.73-2.94l-8.2-14.2a2 2 0 00-3.42 0z" />
+            </svg>
+            <h2 class="text-xs font-bold uppercase tracking-wider text-amber-400">Important Disclaimer &amp; Non-Reliance Notice (New Zealand)</h2>
+          </div>
+          <div class="space-y-2 text-xs leading-relaxed text-slate-300">
+            <p>
+              <strong class="text-white">General Information Only:</strong> This document is provided strictly for general educational and informational purposes. It does not take your personal, business, financial, or tax circumstances into account and must not be treated as legal, financial, tax, or professional business advice.
+            </p>
+            <p>
+              <strong class="text-white">Consult Official Terms First:</strong> Platform rules, eligibility criteria, payout thresholds, and country lists can change without notice. Before acting on any monetisation programme, you must read and verify the current official <em>Facebook Terms of Service</em>, <em>Meta Partner Monetisation Policies</em>, <em>Content Monetisation Policies</em>, and relevant tax obligations directly with Meta and qualified New Zealand professionals (such as Inland Revenue or an accountant).
+            </p>
+            <p>
+              <strong class="text-white">No Guarantees &amp; Limitation of Liability:</strong> Neither ZM nor the AI tool guarantees eligibility, invitations, views, or earnings, and neither accepts any responsibility or liability&mdash;to the maximum extent permitted under New Zealand law&mdash;for any decision, action, loss, or outcome arising from your use of or reliance on this information pack. Nothing in this notice limits or excludes any right or obligation that cannot lawfully be excluded under New Zealand legislation (including the <em>Fair Trading Act 1986</em> and <em>Consumer Guarantees Act 1993</em>, where applicable). ZM and AI are independent of, and not endorsed by, Meta Platforms, Inc.
+            </p>
+          </div>
+        </div>
+
+        <!-- Front Page Footer & Copyright -->
+        <footer class="mt-6 pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
+          <p>&copy; 2026 ZM (co-created with AI). Produced in Aotearoa New Zealand, 9 December 2026 (NZDT).</p>
+          <p>Shared for educational &amp; informational use &bull; NZ English</p>
+        </footer>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 2: 2026 MONETISATION PROGRAMMES & KEY TERMS AND CONDITIONS     -->
+    <!-- =================================================================== -->
+    <section
+      id="page-2"
+      class="bg-white rounded-3xl shadow-md border border-slate-200 overflow-hidden break-after-page print:rounded-none print:shadow-none print:border-0"
+    >
+      <!-- Top Header Strip -->
+      <div class="bg-gradient-to-r from-slate-900 via-brand-900 to-slate-900 text-white px-6 sm:px-10 py-6">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+          <span class="text-xs font-bold uppercase tracking-wider text-teal-300">Page 2 of 3 &bull; Policy &amp; Programmes Breakdown</span>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/10 text-xs font-semibold text-kiwi-100">
+            <span class="w-1.5 h-1.5 rounded-full bg-kiwi-500"></span>
+            NZ Eligible Country (Verified Dec 2026)
+          </span>
+        </div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">
+          2026 Monetisation Programmes &amp; Key Terms
+        </h2>
+        <p class="mt-2 text-sm text-slate-300 max-w-3xl leading-relaxed">
+          Meta retired In-stream Ads, Ads on Reels, and the Performance Bonus on <strong>31 August 2025</strong> and ended In-stream Ads for Live on <strong>15 June 2026</strong>, unifying ad-style payouts into one programme: <strong>Facebook Content Monetisation</strong>.
+        </p>
+      </div>
+
+      <div class="p-6 sm:p-10 space-y-8 print:p-7 print:space-y-6">
+        <!-- SECTION A: MONETISATION PROGRAMMES TABLE -->
+        <div>
+          <div class="flex flex-wrap items-end justify-between gap-2 mb-4">
+            <div>
+              <h3 class="text-lg sm:text-xl font-extrabold text-slate-900">1. The 2026 Monetisation Programmes at a Glance</h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-0.5">
+                New Zealand is officially eligible across Meta's core programmes: <strong>70 countries/territories</strong> (37 supported languages) for Content Monetisation, <strong>75</strong> for Stars, and <strong>37 markets</strong> for Subscriptions. Ignore outdated guides still quoting "10,000 followers and 600,000 watch minutes" for ad revenue&mdash;those belonged to retired programmes.
+              </p>
+            </div>
+          </div>
+
+          <!-- Responsive Table Wrapper -->
+          <div class="overflow-x-auto rounded-2xl border border-slate-200">
+            <table class="w-full text-left border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr class="bg-slate-50 border-b border-slate-200 text-slate-700">
+                  <th class="py-3.5 px-4 font-bold">Programme</th>
+                  <th class="py-3.5 px-4 font-bold">How You Qualify (2026 Rules)</th>
+                  <th class="py-3.5 px-4 font-bold">How You Earn</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200">
+                <tr class="hover:bg-brand-50/40 transition">
+                  <td class="py-3.5 px-4 font-bold text-brand-700 align-top">
+                    Facebook Content Monetisation
+                    <span class="block mt-1 inline-block px-2 py-0.5 rounded-md bg-brand-100 text-brand-700 text-[11px] font-semibold">Core Unified Programme</span>
+                  </td>
+                  <td class="py-3.5 px-4 text-slate-700 align-top">
+                    <strong class="text-slate-900">Invite-only</strong> (no published follower minimum). Submit the in-app interest form via Creator / Professional Dashboard and await an official invitation.
+                  </td>
+                  <td class="py-3.5 px-4 text-slate-700 align-top">
+                    Reels, longer videos, photo posts, text posts, and Stories based on <strong class="text-slate-900">Qualified Views</strong> &amp; watch time.
+                  </td>
+                </tr>
+                <tr class="hover:bg-brand-50/40 transition">
+                  <td class="py-3.5 px-4 font-bold text-slate-900 align-top">
+                    Facebook Stars
+                    <span class="block mt-1 inline-block px-2 py-0.5 rounded-md bg-amber-100 text-amber-800 text-[11px] font-semibold">Best Early Milestone</span>
+                  </td>
+                  <td class="py-3.5 px-4 text-slate-700 align-top">
+                    <strong class="text-slate-900">500+ followers</strong> held for at least <strong class="text-slate-900">30 consecutive days</strong>, age 18+, plus compliance with Stars Terms.
+                  </td>
+                  <td class="py-3.5 px-4 text-slate-700 align-top">
+                    Direct viewer tips on Reels, videos, photos, text posts, Stories, and Live streams (<strong class="text-slate-900">US$0.01</strong> per Star before applicable deductions/fees).
+                  </td>
+                </tr>
+                <tr class="hover:bg-brand-50/40 transition">
+                  <td class="py-3.5 px-4 font-bold text-slate-900 align-top">
+                    Subscriptions
+                    <span class="block mt-1 inline-block px-2 py-0.5 rounded-md bg-teal-100 text-teal-800 text-[11px] font-semibold">QA-Verified Threshold</span>
+                  </td>
+                  <td class="py-3.5 px-4 text-slate-700 align-top">
+                    <strong class="text-slate-900">10,000+ followers</strong> OR <strong class="text-slate-900">250+ return viewers</strong>, <em>plus</em> <strong class="text-slate-900">50,000 post engagements</strong> OR <strong class="text-slate-900">180,000 watch minutes</strong> in the past 60 days (admins 18+).
+                  </td>
+                  <td class="py-3.5 px-4 text-slate-700 align-top">
+                    Recurring monthly fees from dedicated fans in exchange for subscriber-only posts, Lives, badges, or Groups.
+                  </td>
+                </tr>
+                <tr class="hover:bg-brand-50/40 transition">
+                  <td class="py-3.5 px-4 font-bold text-slate-900 align-top">
+                    Branded Content &amp; Affiliate Partnerships
+                    <span class="block mt-1 inline-block px-2 py-0.5 rounded-md bg-slate-100 text-slate-700 text-[11px] font-semibold">Sponsorships &amp; Links</span>
+                  </td>
+                  <td class="py-3.5 px-4 text-slate-700 align-top">
+                    No published follower minimum for Branded Content; Affiliate Partnerships (launched 24 March 2026) require age 18+, policy compliance, and registration with participating affiliate partners (subject to market availability).
+                  </td>
+                  <td class="py-3.5 px-4 text-slate-700 align-top">
+                    Paid brand sponsorships disclosed with Meta's <strong class="text-slate-900">Paid partnership</strong> label (plus optional Partnership Ads), or sales commissions via tagged affiliate product banners.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- QA Verification & Formula Mini-Bar -->
+          <div class="mt-3 rounded-2xl bg-brand-50 border border-brand-100 p-4 flex flex-col gap-2 text-xs">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div class="text-brand-900 leading-relaxed">
+                <strong class="font-bold">QA-Verified 2026 Metrics (Meta, 30 March 2026):</strong> Meta paid creators nearly <strong>US$3 billion in 2025</strong> (60% to Reels), and now displays <em>Qualified Views</em>, <em>Non-Qualified Views</em> (across 12 reasons), and <em>Earnings Rate</em> in your dashboard:
+                <code class="px-2 py-0.5 rounded bg-white border border-brand-200 font-semibold text-brand-700 ml-1">Estimated Earnings = (Qualified Views &divide; 1,000) &times; Earnings Rate</code>
+              </div>
+              <span class="text-[11px] text-slate-500 shrink-0 italic">*Meta's app menus use US spelling (e.g., "Monetization").</span>
+            </div>
+            <p class="text-[11px] text-slate-600">
+              <strong>Note on Creator Fast Track (launched 18 March 2026):</strong> Meta also runs an accelerator for established creators (20,000+ followers on Instagram, TikTok, or YouTube) offering immediate Content Monetisation access and monthly bonuses in selected markets; check your in-app Creator Dashboard to confirm current New Zealand availability.
+            </p>
+          </div>
+        </div>
+
+        <!-- SECTION B: KEY 2026 TERMS AND CONDITIONS -->
+        <div>
+          <h3 class="text-lg sm:text-xl font-extrabold text-slate-900 mb-1">2. Key 2026 Terms &amp; Conditions You Must Follow</h3>
+          <p class="text-xs sm:text-sm text-slate-600 mb-4">
+            Every programme is governed by Meta's <strong>Partner Monetisation Policies</strong> and <strong>Content Monetisation Policies</strong>. Breaking any of these rules can block your invitation or pause your payouts.
+          </p>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <!-- Rule Card 1 -->
+            <article class="rounded-2xl border border-slate-200 p-4 bg-slate-50/60 break-inside-avoid">
+              <div class="flex items-center gap-2.5 mb-2">
+                <span class="w-7 h-7 rounded-lg bg-brand-600 text-white text-xs font-bold flex items-center justify-center shrink-0">01</span>
+                <h4 class="font-bold text-slate-900 text-sm">Baseline Eligibility &amp; Presence</h4>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                You must be <strong>18 or older</strong>, run a <strong>Facebook Page</strong> or enable <strong>Professional Mode</strong> on your profile (standard private profiles cannot earn), maintain at least <strong>30 days</strong> of active presence, and link a financial payout account in an eligible country such as New Zealand.
+              </p>
+            </article>
+
+            <!-- Rule Card 2 -->
+            <article class="rounded-2xl border border-slate-200 p-4 bg-slate-50/60 break-inside-avoid">
+              <div class="flex items-center gap-2.5 mb-2">
+                <span class="w-7 h-7 rounded-lg bg-brand-600 text-white text-xs font-bold flex items-center justify-center shrink-0">02</span>
+                <h4 class="font-bold text-slate-900 text-sm">Strict Originality (13 March 2026 Update)</h4>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                You can only monetise work you created, helped create, or directly appear in. Re-uploading clips from other apps with watermarks, or making low-effort tweaks (borders, speed changes, or basic captions over someone else's video), triggers demonetisation.
+              </p>
+            </article>
+
+            <!-- Rule Card 3 -->
+            <article class="rounded-2xl border border-slate-200 p-4 bg-slate-50/60 break-inside-avoid">
+              <div class="flex items-center gap-2.5 mb-2">
+                <span class="w-7 h-7 rounded-lg bg-teal-600 text-white text-xs font-bold flex items-center justify-center shrink-0">03</span>
+                <h4 class="font-bold text-slate-900 text-sm">AI-Assisted Content &amp; Transparency</h4>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                Meta permits AI-assisted work when there is genuine human authorship and creative direction&mdash;provided you apply synthetic media disclosures where required. Mass-produced, low-effort automated spam gets deprioritised and demonetised.
+              </p>
+            </article>
+
+            <!-- Rule Card 4 -->
+            <article class="rounded-2xl border border-slate-200 p-4 bg-slate-50/60 break-inside-avoid">
+              <div class="flex items-center gap-2.5 mb-2">
+                <span class="w-7 h-7 rounded-lg bg-rose-600 text-white text-xs font-bold flex items-center justify-center shrink-0">04</span>
+                <h4 class="font-bold text-slate-900 text-sm">Banned Post Formats</h4>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                <strong>Static videos</strong> (a single still image paired with audio), <strong>image slideshows</strong>, <strong>text montages</strong>, and <strong>looping videos</strong> are disqualified from earning. Publish photography or artwork as native photo posts, or give videos genuine motion and editing.
+              </p>
+            </article>
+
+            <!-- Rule Card 5 -->
+            <article class="rounded-2xl border border-slate-200 p-4 bg-slate-50/60 break-inside-avoid">
+              <div class="flex items-center gap-2.5 mb-2">
+                <span class="w-7 h-7 rounded-lg bg-teal-600 text-white text-xs font-bold flex items-center justify-center shrink-0">05</span>
+                <h4 class="font-bold text-slate-900 text-sm">Minimum Lengths &amp; Qualified Views</h4>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                Public <strong>Reels</strong> must be at least <strong>10 seconds</strong> long (in one of 37 supported languages), and <strong>Stories</strong> at least <strong>5 seconds</strong> (reshared posts in Stories do not earn). Meta excludes repeat views in one session, views shorter than 5 seconds, boosted posts, and posts crossposted from Pages you do not manage (crossposting your own Instagram content still counts).
+              </p>
+            </article>
+
+            <!-- Rule Card 6 -->
+            <article class="rounded-2xl border border-slate-200 p-4 bg-slate-50/60 break-inside-avoid">
+              <div class="flex items-center gap-2.5 mb-2">
+                <span class="w-7 h-7 rounded-lg bg-amber-600 text-white text-xs font-bold flex items-center justify-center shrink-0">06</span>
+                <h4 class="font-bold text-slate-900 text-sm">Clean Audio, Captions &amp; Real Audience</h4>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                Use original audio you own or tracks cleared in <strong>Meta Sound Collection</strong> (copyright claims can place earnings on hold during review, or transfer earnings to a rights holder if upheld). Cut engagement bait ("Comment YES below!"), clickbait, and hashtag-stuffed captions. Manage growth ethically via <strong>Creator Dashboard on web</strong> (launched 18 Nov 2026) and the <strong>Audience Manager</strong> (announced 2 Dec 2026).
+              </p>
+            </article>
+
+            <!-- Rule Card 7 (Full Width) -->
+            <article class="md:col-span-2 rounded-2xl border border-kiwi-200 p-4 bg-kiwi-50/60 break-inside-avoid">
+              <div class="flex items-center gap-2.5 mb-2">
+                <span class="w-7 h-7 rounded-lg bg-kiwi-600 text-white text-xs font-bold flex items-center justify-center shrink-0">07</span>
+                <h4 class="font-bold text-slate-900 text-sm">Payout Deadlines, Thresholds &amp; NZ Tax Setup</h4>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                <strong>Set up payouts immediately upon invitation:</strong> Under Content Monetisation, incomplete payout setup can cause views to register as non-qualified; across monetisation tools generally, accounts without payout details face earnings caps, pause earning at <strong>5 months</strong>, and <strong>forfeit accrued earnings after 6 months</strong>. Payouts issue around the <strong>21st of each month</strong> (combining balances across tools). Outside the US, Meta's Help Centre lists a minimum of <strong>US$25</strong> for non-wire methods (such as PayPal) and <strong>US$100</strong> for wire/bank transfers (note: Meta's legal Terms also cite US$100 for non-US creators; smaller balances roll over automatically).
+              </p>
+              <p class="text-xs sm:text-sm text-slate-700 leading-relaxed mt-2 pt-2 border-t border-kiwi-200/70">
+                <strong>Aotearoa New Zealand Tax Note:</strong> Provide US tax details (typically Form <strong>W-8BEN</strong> for NZ individuals) during Meta setup, and check <strong>Inland Revenue (IRD)</strong> rules. The NZ tax year runs <strong>1 April&ndash;31 March</strong>: untaxed creator income over <strong>NZ$200</strong> generally requires an IR3 return, though <em>school students</em> earning under <strong>NZ$2,340</strong> in a tax year from self-employment (including content creation) do not pay tax on that income under IRD's school student exemption.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 3: MONETISATION ACTION CHECKLIST INFOGRAPHIC                   -->
+    <!-- =================================================================== -->
+    <section
+      id="page-3"
+      class="bg-white rounded-3xl shadow-md border border-slate-200 overflow-hidden print:rounded-none print:shadow-none print:border-0"
+    >
+      <!-- Infographic Hero Header -->
+      <div class="bg-gradient-to-br from-brand-600 via-indigo-600 to-teal-500 text-white px-6 sm:px-10 py-7">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+          <span class="text-xs font-bold uppercase tracking-wider text-indigo-100">Page 3 of 3 &bull; Visual Roadmap &amp; Interactive Checklist</span>
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/15 backdrop-blur-sm text-xs font-bold">
+            3 Phases &bull; 8 Action Steps
+          </span>
+        </div>
+
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-5">
+          <div>
+            <h2 class="text-2xl sm:text-4xl font-black tracking-tight">
+              Monetisation Action Checklist
+            </h2>
+            <p class="mt-1.5 text-sm text-indigo-100 max-w-xl">
+              Follow these three phases in order to build an eligible Page, stay policy-safe, trigger Meta's review, and lock in payouts. Tick off steps as you go!
+            </p>
+          </div>
+
+          <!-- Live Readiness Progress Gauge -->
+          <div class="bg-white/15 backdrop-blur-md rounded-2xl p-4 min-w-[220px] border border-white/20">
+            <div class="flex items-center justify-between text-xs font-bold mb-1.5">
+              <span>Your Readiness Score</span>
+              <span id="progressLabel">0 / 8 (0%)</span>
+            </div>
+            <div class="w-full h-2.5 bg-slate-900/30 rounded-full overflow-hidden">
+              <div id="progressBar" class="h-full w-0 bg-amber-300 rounded-full transition-all duration-300"></div>
+            </div>
+            <p id="progressHint" class="text-[11px] text-indigo-100 mt-1.5">Start with Phase 1 to lay your foundation.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Filter & Reset Controls (Hidden when printing) -->
+      <div class="px-6 sm:px-10 py-4 bg-slate-50 border-b border-slate-200 flex flex-wrap items-center justify-between gap-3 print:hidden">
+        <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter checklist phases">
+          <button type="button" data-filter="all" class="phase-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-900 text-white transition cursor-pointer">
+            All 8 Steps
+          </button>
+          <button type="button" data-filter="Account Setup" class="phase-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:border-kiwi-500 transition cursor-pointer">
+            Phase 1: Account Setup
+          </button>
+          <button type="button" data-filter="Content & Policy Compliance" class="phase-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:border-brand-500 transition cursor-pointer">
+            Phase 2: Content &amp; Policy
+          </button>
+          <button type="button" data-filter="Enrolment & Payouts" class="phase-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:border-amber-500 transition cursor-pointer">
+            Phase 3: Enrolment &amp; Payouts
+          </button>
+        </div>
+
+        <button
+          type="button"
+          id="resetChecklistBtn"
+          class="px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:text-rose-600 hover:bg-rose-50 border border-transparent hover:border-rose-200 transition cursor-pointer"
+        >
+          Reset Ticks
+        </button>
+      </div>
+
+      <!-- INFOGRAPHIC BODY: 3 VISUAL PHASES -->
+      <div class="p-6 sm:p-10 space-y-8 print:p-7 print:space-y-6">
+
+        <!-- Visual 3-Phase Summary Banner -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div class="rounded-2xl bg-kiwi-50 border border-kiwi-100 p-3.5 flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-kiwi-600 text-white flex items-center justify-center font-black text-sm shrink-0">P1</div>
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wide text-kiwi-700">Phase 1 &bull; Steps 1&ndash;3</p>
+              <p class="text-sm font-extrabold text-slate-900">Account Setup</p>
+            </div>
+          </div>
+          <div class="rounded-2xl bg-brand-50 border border-brand-100 p-3.5 flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-brand-600 text-white flex items-center justify-center font-black text-sm shrink-0">P2</div>
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wide text-brand-700">Phase 2 &bull; Steps 4&ndash;5</p>
+              <p class="text-sm font-extrabold text-slate-900">Content &amp; Policy</p>
+            </div>
+          </div>
+          <div class="rounded-2xl bg-amber-50 border border-amber-200 p-3.5 flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-amber-500 text-white flex items-center justify-center font-black text-sm shrink-0">P3</div>
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wide text-amber-800">Phase 3 &bull; Steps 6&ndash;8</p>
+              <p class="text-sm font-extrabold text-slate-900">Enrolment &amp; Payouts</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Checklist Infographic Container (Rendered cleanly via JS for reliable state & print support) -->
+        <div id="checklistInfographic" class="space-y-7">
+          <!-- Populated dynamically on load -->
+        </div>
+
+        <!-- Inspiring Closing Callout & Review Reminder -->
+        <div class="rounded-2xl bg-gradient-to-r from-slate-900 to-brand-900 text-white p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 break-inside-avoid">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-wider text-amber-300 mb-1">Creator Mindset &bull; Play the Long Game</p>
+            <h3 class="text-base sm:text-lg font-extrabold">Originality beats shortcuts every time.</h3>
+            <p class="text-xs sm:text-sm text-slate-300 mt-1 max-w-2xl leading-relaxed">
+              Whether you are launching your first side hustle or growing an established business brand, focus on genuine creativity, real community conversations, and clean policy habits. Always double-check eligibility directly inside <strong>Meta Business Suite</strong> or your <strong>Facebook Creator Dashboard</strong>.
+            </p>
+          </div>
+          <div class="shrink-0 rounded-xl bg-white/10 border border-white/15 px-4 py-3 text-xs">
+            <p class="text-slate-300 font-medium">Next Scheduled QA Review</p>
+            <p class="text-base font-extrabold text-teal-300 mt-0.5">9 March 2027</p>
+            <p class="text-[11px] text-slate-400 mt-0.5">&copy; 2026 ZM &amp; AI (NZDT)</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- VERIFIED REFERENCE LIST & QUALITY ASSURANCE SOURCES (DEC 2026)      -->
+    <!-- =================================================================== -->
+    <section
+      id="references"
+      class="bg-white rounded-3xl shadow-md border border-slate-200 overflow-hidden break-before-page print:rounded-none print:shadow-none print:border-0"
+    >
+      <div class="bg-slate-900 text-white px-6 sm:px-10 py-5 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-kiwi-500">Appendix &bull; Quality Assurance &amp; Primary Documentation</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold tracking-tight mt-0.5">Verified Reference List</h2>
+        </div>
+        <div class="rounded-xl bg-white/10 border border-white/15 px-3.5 py-2 text-xs text-slate-200">
+          <span class="font-bold text-kiwi-500">&#10003; All 16 Sources Checked:</span> 9 December 2026, 06:10 NZDT
+        </div>
+      </div>
+
+      <div class="p-6 sm:p-10 space-y-6 print:p-7 print:space-y-5">
+        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+          All policies, thresholds, dates, tax exemptions, and legal parameters in this information pack were verified directly against the official primary sources below on <strong>Wednesday, 9 December 2026</strong>. Because platform and government web addresses frequently move or update, live URLs have intentionally been omitted to prevent broken links. To read the most current version of any document, search the exact <strong>publisher and document title</strong> below on your preferred search engine or directly on official Meta and New Zealand Government websites.
+        </p>
+
+        <!-- Group 1: Meta / Facebook Official Sources -->
+        <div>
+          <h3 class="text-xs font-extrabold uppercase tracking-wider text-brand-700 mb-3 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-brand-600"></span>
+            A. Meta &amp; Facebook Official Creator, Policy &amp; Newsroom Sources (2026)
+          </h3>
+          <ol class="space-y-2.5 text-xs text-slate-700 list-decimal pl-5">
+            <li>
+              <strong class="text-slate-900">Meta for Creators</strong> &mdash; <em>Facebook Content Monetisation</em> (Programme Overview, Eligibility &amp; Interest Form). Verified current as of Dec 2026.
+            </li>
+            <li>
+              <strong class="text-slate-900">Meta for Creators</strong> &mdash; <em>New Tips to Help You Earn on Facebook Content Monetisation</em> (Published 30 March 2026; Qualified Views, Non-Qualified Views, Earnings Rate, 10s Reels / 5s Watch Time rules, US$3B 2025 payouts).
+            </li>
+            <li>
+              <strong class="text-slate-900">Meta Newsroom</strong> &mdash; <em>Rewarding Original Creators on Facebook</em> (Published 13 March 2026; Updated Original Content Guidelines &amp; Copycat/Repost Enforcement).
+            </li>
+            <li>
+              <strong class="text-slate-900">Meta Newsroom</strong> &mdash; <em>Creator Fast Track: A New Way to Quickly Grow Your Audience and Earn Money on Facebook</em> (Published 18 March 2026; updated 13 November 2026; New Metrics &amp; Annual Payout Figures).
+            </li>
+            <li>
+              <strong class="text-slate-900">Meta for Creators</strong> &mdash; <em>Community and Monetisation Guidelines</em> (Partner Monetisation Policies &amp; Content Monetisation Policies Hub). Verified current as of Dec 2026.
+            </li>
+            <li>
+              <strong class="text-slate-900">Meta for Creators</strong> &mdash; <em>Facebook Stars</em> (500 Followers / 30 Consecutive Days Eligibility &amp; US$0.01/Star Overview). Verified current as of Dec 2026.
+            </li>
+            <li>
+              <strong class="text-slate-900">Meta for Creators</strong> &mdash; <em>Subscriptions on Facebook</em> (10,000 Followers / 250+ Return Viewers &amp; Engagement/Watch-Time Requirements). Verified current as of Dec 2026.
+            </li>
+            <li>
+              <strong class="text-slate-900">Meta for Creators</strong> &mdash; <em>Facebook Branded Content: How Creators Earn from Brands</em> (Paid Partnership Label &amp; Partnership Ads). Verified current as of Dec 2026.
+            </li>
+            <li>
+              <strong class="text-slate-900">Meta for Creators</strong> &mdash; <em>Earn from Affiliates</em> (Facebook Affiliate Partnerships Eligibility &amp; 18+ Requirements). Verified current as of Dec 2026.
+            </li>
+            <li>
+              <strong class="text-slate-900">Meta for Creators</strong> &mdash; <em>All the Tools Behind Your Creator Work on Facebook, Now on Web</em> (Published 18 November 2026; Web Onboarding for Stars, Subscriptions &amp; Content Monetisation).
+            </li>
+            <li>
+              <strong class="text-slate-900">Meta for Creators</strong> &mdash; <em>Investing in Creators With More Tools, Support, and Resources on Facebook</em> (Published 2 December 2026; Audience Manager in Creator Dashboard).
+            </li>
+          </ol>
+        </div>
+
+        <!-- Group 2: New Zealand Official Legislation, Tax & Timezone Sources -->
+        <div class="pt-4 border-t border-slate-100">
+          <h3 class="text-xs font-extrabold uppercase tracking-wider text-kiwi-700 mb-3 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-kiwi-600"></span>
+            B. Aotearoa New Zealand Legislation, Tax &amp; Timezone Sources
+          </h3>
+          <ol start="12" class="space-y-2.5 text-xs text-slate-700 list-decimal pl-5">
+            <li>
+              <strong class="text-slate-900">Inland Revenue (Te Tari Taake)</strong> &mdash; <em>Making Money Online: Digital Content Creators</em> (NZ Tax Overview for Online Creators). Verified current Dec 2026.
+            </li>
+            <li>
+              <strong class="text-slate-900">Inland Revenue (Te Tari Taake)</strong> &mdash; <em>When Your Content Creation Work Is Income</em> (1 April&ndash;31 March Tax Year, NZ$200 IR3 Rule &amp; NZ$2,340 School Student Self-Employment Exemption). Verified current Dec 2026.
+            </li>
+            <li>
+              <strong class="text-slate-900">New Zealand Legislation (Parliamentary Counsel Office)</strong> &mdash; <em>Fair Trading Act 1986</em> (Public Act 1986 No 121). Official current reprint.
+            </li>
+            <li>
+              <strong class="text-slate-900">New Zealand Legislation (Parliamentary Counsel Office)</strong> &mdash; <em>Consumer Guarantees Act 1993</em> (Public Act 1993 No 91). Official current reprint.
+            </li>
+            <li>
+              <strong class="text-slate-900">New Zealand Government (Govt.nz)</strong> &mdash; <em>Daylight Saving in NZ</em> (Official 2026&ndash;2029 NZDT &amp; NZST Schedule: 27 Sep 2026 &ndash; 4 Apr 2027). Verified current Dec 2026.
+            </li>
+          </ol>
+        </div>
+
+        <!-- QA Audit Footer -->
+        <div class="rounded-2xl bg-slate-50 border border-slate-200 p-4 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-600">
+          <p><strong>QA Verification Note:</strong> Payout thresholds (US$25 non-wire vs US$100 wire/Terms outside US), country counts (70 Content Monetisation / 75 Stars / 37 Subscriptions), and programme retirement dates (31 Aug 2025 &amp; 15 Jun 2026) were cross-checked on 9 Dec 2026.</p>
+          <p class="font-semibold text-slate-800">&copy; 2026 ZM &amp; AI &bull; Review Due 9 March 2027</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- INTERACTIVE CHECKLIST & PRINT LOGIC                                   -->
+  <!-- ===================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      /**
+       * Storage key for persisting checklist progress safely in localStorage.
+       */
+      const STORAGE_KEY = 'zm_fb_2026_monetisation_checklist_v1';
+
+      /**
+       * Master data for the 3-Phase, 8-Step Monetisation Action Checklist.
+       * Written strictly in New Zealand English.
+       */
+      const PHASES = [
+        {
+          id: 'Account Setup',
+          badge: 'PHASE 1',
+          title: 'Account Setup',
+          subtitle: 'Switch on professional tools and prove you are a real, consistent creator.',
+          accentBorder: 'border-kiwi-200',
+          accentBg: 'bg-kiwi-50',
+          accentPill: 'bg-kiwi-600 text-white',
+          accentLine: 'bg-kiwi-200',
+          accentRing: 'focus:ring-kiwi-500',
+          steps: [
+            {
+              id: '1',
+              number: '01',
+              label: 'Switch to a Facebook Page or turn on Professional Mode',
+              detail: 'Standard personal profiles cannot access monetisation tools or creator analytics.',
+              icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />'
+            },
+            {
+              id: '2',
+              number: '02',
+              label: 'Build at least 30 days of consistent, public posting history',
+              detail: 'Required to establish an authentic presence under Meta\'s Partner Monetisation Policies.',
+              icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />'
+            },
+            {
+              id: '3',
+              number: '03',
+              label: 'Check Page status in Creator / Professional Dashboard or Meta Business Suite',
+              detail: 'Go to Monetisation \u2192 Overview \u2192 View Page eligibility (available on mobile and Creator Dashboard on web) and clear any policy warnings.',
+              icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />'
+            }
+          ]
+        },
+        {
+          id: 'Content & Policy Compliance',
+          badge: 'PHASE 2',
+          title: 'Content & Policy Compliance',
+          subtitle: 'Audit your posts so Meta\'s originality and format checks work in your favour.',
+          accentBorder: 'border-brand-200',
+          accentBg: 'bg-brand-50',
+          accentPill: 'bg-brand-600 text-white',
+          accentLine: 'bg-brand-200',
+          accentRing: 'focus:ring-brand-500',
+          steps: [
+            {
+              id: '4',
+              number: '04',
+              label: 'Audit posts for banned formats and unoriginal content',
+              detail: 'Remove static-image-plus-audio videos, image slideshows, text montages, looping clips, and watermarked reposts.',
+              icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />'
+            },
+            {
+              id: '5',
+              number: '05',
+              label: 'Meet minimum durations and clean-audio rules on new posts',
+              detail: 'Keep Reels at least 10 seconds (one language), Stories at least 5 seconds, use original or Meta Sound Collection audio, and drop engagement bait.',
+              icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2z" />'
+            }
+          ]
+        },
+        {
+          id: 'Enrolment & Payouts',
+          badge: 'PHASE 3',
+          title: 'Enrolment & Payouts',
+          subtitle: 'Register interest, unlock early fan tips, and complete payout setup on time (age 18+).',
+          accentBorder: 'border-amber-200',
+          accentBg: 'bg-amber-50',
+          accentPill: 'bg-amber-500 text-white',
+          accentLine: 'bg-amber-200',
+          accentRing: 'focus:ring-amber-500',
+          steps: [
+            {
+              id: '6',
+              number: '06',
+              label: 'Submit the Facebook Content Monetisation interest form',
+              detail: 'Open Professional / Creator Dashboard \u2192 Monetisation \u2192 Content Monetisation to register your interest.',
+              icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />'
+            },
+            {
+              id: '7',
+              number: '07',
+              label: 'Enable Facebook Stars once you reach 500 followers for 30 consecutive days',
+              detail: 'Lets you start earning direct fan tips (~US$0.01 per Star) while waiting on your Content Monetisation invitation.',
+              icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />'
+            },
+            {
+              id: '8',
+              number: '08',
+              label: 'Accept Terms, add NZ payout details, and submit tax info immediately upon invitation',
+              detail: 'Complete setup right away (strictly within 6 months to avoid forfeiting accrued earnings; earnings pause at 5 months). Payouts issue around the 21st once you hit US$25 (non-wire, e.g. PayPal) or US$100 (wire/bank transfer).',
+              icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />'
+            }
+          ]
+        }
+      ];
+
+      let checkedMap = {};
+      let activeFilter = 'all';
+      let toastTimeout = null;
+
+      /**
+       * Safely loads saved checkbox states from localStorage.
+       */
+      function loadState() {
+        try {
+          const raw = window.localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (parsed && typeof parsed === 'object') {
+              checkedMap = parsed;
+            }
+          }
+        } catch (err) {
+          // Fallback gracefully when running in restricted iframe environments
+          checkedMap = {};
+        }
+      }
+
+      /**
+       * Safely saves checkbox states to localStorage.
+       */
+      function saveState() {
+        try {
+          window.localStorage.setItem(STORAGE_KEY, JSON.stringify(checkedMap));
+        } catch (err) {
+          // Ignore storage quota or sandbox restrictions quietly
+        }
+      }
+
+      /**
+       * Displays a brief non-blocking status toast (no alert/confirm).
+       */
+      function showToast(message) {
+        const banner = document.getElementById('toastBanner');
+        const msgEl = document.getElementById('toastMessage');
+        if (!banner || !msgEl) return;
+
+        msgEl.textContent = message;
+        banner.classList.remove('hidden');
+
+        if (toastTimeout) {
+          window.clearTimeout(toastTimeout);
+        }
+        toastTimeout = window.setTimeout(function () {
+          banner.classList.add('hidden');
+        }, 2600);
+      }
+
+      /**
+       * Updates the visual progress gauge in the Page 3 hero header.
+       */
+      function updateProgress() {
+        const totalSteps = 8;
+        let completed = 0;
+
+        PHASES.forEach(function (phase) {
+          phase.steps.forEach(function (step) {
+            if (checkedMap[step.id]) completed += 1;
+          });
+        });
+
+        const pct = Math.round((completed / totalSteps) * 100);
+        const bar = document.getElementById('progressBar');
+        const label = document.getElementById('progressLabel');
+        const hint = document.getElementById('progressHint');
+
+        if (bar) bar.style.width = pct + '%';
+        if (label) label.textContent = completed + ' / ' + totalSteps + ' (' + pct + '%)';
+
+        if (hint) {
+          if (completed === 0) {
+            hint.textContent = 'Start with Phase 1 to lay your foundation.';
+          } else if (completed < 4) {
+            hint.textContent = 'Great start — keep building momentum!';
+          } else if (completed < 8) {
+            hint.textContent = 'Over halfway! You are getting policy-ready.';
+          } else {
+            hint.textContent = 'Ka pai! All 8 readiness steps ticked off.';
+          }
+        }
+      }
+
+      /**
+       * Renders the 3-Phase Checklist Infographic into the DOM.
+       */
+      function renderChecklist() {
+        const container = document.getElementById('checklistInfographic');
+        if (!container) return;
+
+        container.innerHTML = '';
+
+        PHASES.forEach(function (phase) {
+          // Apply phase filter on screen (all phases always visible when printing via print:block)
+          const isHiddenByFilter = activeFilter !== 'all' && activeFilter !== phase.id;
+
+          const phaseBlock = document.createElement('div');
+          phaseBlock.className = (isHiddenByFilter ? 'hidden print:block ' : '') + 'break-inside-avoid';
+
+          // Phase Heading Row
+          const headerHtml =
+            '<div class="flex flex-wrap items-center gap-3 mb-3.5">' +
+              '<span class="px-2.5 py-1 rounded-lg text-[11px] font-black tracking-wider ' + phase.accentPill + '">' + phase.badge + '</span>' +
+              '<h3 class="text-base sm:text-lg font-extrabold text-slate-900">' + phase.title + '</h3>' +
+              '<span class="text-xs text-slate-500 hidden sm:inline">&mdash; ' + phase.subtitle + '</span>' +
+            '</div>';
+
+          // Steps Timeline Stack
+          let stepsHtml = '<div class="relative pl-4 sm:pl-6 space-y-3">';
+          // Vertical infographic connector line
+          stepsHtml += '<div class="absolute left-1.5 sm:left-2.5 top-3 bottom-3 w-0.5 ' + phase.accentLine + ' rounded-full" aria-hidden="true"></div>';
+
+          phase.steps.forEach(function (step) {
+            const isChecked = Boolean(checkedMap[step.id]);
+            const cardClasses = isChecked
+              ? 'bg-slate-50 border-kiwi-300 ring-1 ring-kiwi-200'
+              : 'bg-white border-slate-200 hover:border-slate-300 hover:shadow-sm';
+
+            stepsHtml +=
+              '<label class="group relative flex items-start gap-3.5 sm:gap-4 p-4 rounded-2xl border transition cursor-pointer select-none ' + cardClasses + '">' +
+                // Connector dot
+                '<span class="absolute -left-[15px] sm:-left-[19px] top-6 w-3 h-3 rounded-full border-2 border-white ' + (isChecked ? 'bg-kiwi-500' : 'bg-slate-300 group-hover:bg-brand-500') + ' transition" aria-hidden="true"></span>' +
+
+                // Accessible Checkbox
+                '<input type="checkbox" data-step-id="' + step.id + '" ' + (isChecked ? 'checked' : '') + ' class="mt-1 w-5 h-5 rounded-md border-slate-300 text-kiwi-600 cursor-pointer shrink-0 ' + phase.accentRing + '" />' +
+
+                // Infographic Icon Pill
+                '<div class="w-10 h-10 rounded-xl ' + phase.accentBg + ' border ' + phase.accentBorder + ' flex items-center justify-center shrink-0 text-slate-700">' +
+                  '<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">' + step.icon + '</svg>' +
+                '</div>' +
+
+                // Text Content
+                '<div class="flex-1 min-w-0">' +
+                  '<div class="flex flex-wrap items-center gap-2">' +
+                    '<span class="text-[11px] font-extrabold uppercase tracking-wider text-slate-400">Step ' + step.number + '</span>' +
+                    (isChecked ? '<span class="px-2 py-0.5 rounded-full bg-kiwi-100 text-kiwi-700 text-[10px] font-bold">Done</span>' : '') +
+                  '</div>' +
+                  '<p class="text-sm sm:text-base font-bold leading-snug mt-0.5 ' + (isChecked ? 'line-through text-slate-400' : 'text-slate-900') + '">' +
+                    step.label +
+                  '</p>' +
+                  '<p class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">' +
+                    step.detail +
+                  '</p>' +
+                '</div>' +
+              '</label>';
+          });
+
+          stepsHtml += '</div>';
+          phaseBlock.innerHTML = headerHtml + stepsHtml;
+          container.appendChild(phaseBlock);
+        });
+
+        // Attach change handlers to newly rendered checkboxes
+        const checkboxes = container.querySelectorAll('input[type="checkbox"][data-step-id]');
+        checkboxes.forEach(function (box) {
+          box.addEventListener('change', function (e) {
+            const id = e.target.getAttribute('data-step-id');
+            checkedMap[id] = e.target.checked;
+            saveState();
+            updateProgress();
+            renderChecklist();
+          });
+        });
+      }
+
+      /**
+       * Initialises UI controls: phase filters, reset button, and print button.
+       */
+      function bindControls() {
+        const filterButtons = document.querySelectorAll('.phase-filter-btn');
+        filterButtons.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            activeFilter = btn.getAttribute('data-filter') || 'all';
+
+            filterButtons.forEach(function (b) {
+              const isSelected = b === btn;
+              b.className = isSelected
+                ? 'phase-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-900 text-white transition cursor-pointer'
+                : 'phase-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:border-brand-500 transition cursor-pointer';
+            });
+
+            renderChecklist();
+          });
+        });
+
+        const resetBtn = document.getElementById('resetChecklistBtn');
+        if (resetBtn) {
+          resetBtn.addEventListener('click', function () {
+            checkedMap = {};
+            saveState();
+            updateProgress();
+            renderChecklist();
+            showToast('Checklist progress cleared.');
+          });
+        }
+
+        const printBtn = document.getElementById('printBtn');
+        if (printBtn) {
+          printBtn.addEventListener('click', function () {
+            try {
+              window.print();
+            } catch (err) {
+              showToast('Use your browser menu (Ctrl+P / Cmd+P) to print or save as PDF.');
+            }
+          });
+        }
+      }
+
+      // Boot application once DOM is ready
+      document.addEventListener('DOMContentLoaded', function () {
+        loadState();
+        bindControls();
+        renderChecklist();
+        updateProgress();
+      });
+    })();
+  </script>
+</body>
+</html>
